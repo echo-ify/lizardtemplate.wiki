@@ -95,3 +95,5 @@ sealed class Plugin : BaseUnityPlugin
 ```cs
 spriteIndex = AddCosmetic(spriteIndex, new TailTuft(this, spriteIndex));
 ```
+
+**i'll finish writing this someday i swear gangalang**
