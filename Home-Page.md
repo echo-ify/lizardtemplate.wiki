@@ -1,6 +1,6 @@
 # Welcome to the Lizard Template wiki!
 
-## This template assumes you have some sort of Visual Studio, or Visual Studio code, and NET4.8 installed, and prior C# knowledge.
+This template assumes you have some sort of Visual Studio, or Visual Studio code, and NET4.8 installed, and prior C# knowledge.
 
 ## Getting started
 * Download the template
